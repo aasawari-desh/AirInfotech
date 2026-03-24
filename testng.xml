@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="AirInfotechSuite" verbose="1">
+
+    <!-- 🔹 First: Login → Search → Logout -->
+    <test name="LoginFlow" preserve-order="true">
+        <classes>
+            <class name="NewPackage.UsingTestNG_Verify_Title"/>
+        </classes>
+    </test>
+
+    <!-- 🔹 Second: Contact Us -->
+    <test name="ContactUsFlow" preserve-order="true">
+        <classes>
+            <class name="NewPackage.Contact_us"/>
+        </classes>
+    </test>
+    
+<!-- 🔹 Third: Forgot password            
+    <test name="ForgotpPasswordFlow" preserve-order="true">
+        <classes>
+            <class name="NewPackage.Forgot_Password"/>
+        </classes>
+    </test>
+-->
+
+</suite>

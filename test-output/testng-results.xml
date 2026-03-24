@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-24T14:59:59 IST" name="AirInfotechSuite" finished-at="2026-03-24T15:00:13 IST" duration-ms="14120">
+    <groups>
+    </groups>
+    <test started-at="2026-03-24T14:59:59 IST" name="LoginFlow" finished-at="2026-03-24T15:00:08 IST" duration-ms="9233">
+      <class name="NewPackage.UsingTestNG_Verify_Title">
+        <test-method is-config="true" signature="setup()[pri:0, instance:NewPackage.UsingTestNG_Verify_Title@c6f5e30]" started-at="2026-03-24T14:59:59 IST" name="setup" finished-at="2026-03-24T15:00:02 IST" duration-ms="3438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginWithValidCredentials()[pri:1, instance:NewPackage.UsingTestNG_Verify_Title@c6f5e30]" started-at="2026-03-24T15:00:02 IST" name="loginWithValidCredentials" finished-at="2026-03-24T15:00:03 IST" duration-ms="385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithValidCredentials -->
+        <test-method signature="defaultSearchTest()[pri:2, instance:NewPackage.UsingTestNG_Verify_Title@c6f5e30]" started-at="2026-03-24T15:00:03 IST" name="defaultSearchTest" finished-at="2026-03-24T15:00:06 IST" depends-on-methods="NewPackage.UsingTestNG_Verify_Title.loginWithValidCredentials" duration-ms="3841" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- defaultSearchTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:NewPackage.UsingTestNG_Verify_Title@c6f5e30]" started-at="2026-03-24T15:00:06 IST" name="tearDown" finished-at="2026-03-24T15:00:08 IST" duration-ms="1565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- NewPackage.UsingTestNG_Verify_Title -->
+    </test> <!-- LoginFlow -->
+    <test started-at="2026-03-24T15:00:08 IST" name="ContactUsFlow" finished-at="2026-03-24T15:00:13 IST" duration-ms="4881">
+      <class name="NewPackage.Contact_us">
+        <test-method signature="testValidContactUsFormSubmission()[pri:0, instance:NewPackage.Contact_us@5b120325]" started-at="2026-03-24T15:00:08 IST" name="testValidContactUsFormSubmission" finished-at="2026-03-24T15:00:13 IST" duration-ms="4880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidContactUsFormSubmission -->
+      </class> <!-- NewPackage.Contact_us -->
+    </test> <!-- ContactUsFlow -->
+  </suite> <!-- AirInfotechSuite -->
+</testng-results>

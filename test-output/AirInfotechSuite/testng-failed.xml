@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [AirInfotechSuite]">
+  <test thread-count="5" name="LoginFlow(failed)">
+    <classes>
+      <class name="NewPackage.UsingTestNG_Verify_Title">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="defaultSearchTest"/>
+          <include name="loginWithValidCredentials"/>
+        </methods>
+      </class> <!-- NewPackage.UsingTestNG_Verify_Title -->
+    </classes>
+  </test> <!-- LoginFlow(failed) -->
+</suite> <!-- Failed suite [AirInfotechSuite] -->
